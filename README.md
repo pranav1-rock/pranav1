@@ -119,7 +119,7 @@ Currently pursuing my **4th Year B.tech. Computer Science** at **CMR Engineering
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pranav1-rock&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kundempranav1&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
