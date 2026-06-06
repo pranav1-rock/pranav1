@@ -123,7 +123,7 @@ Currently pursuing my **4th Year B.tech. Computer Science** at **CMR Engineering
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pranav1-rock&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kundempranav1&theme=tokyonight" />
 </p>
 
 ---
@@ -135,7 +135,7 @@ Currently pursuing my **4th Year B.tech. Computer Science** at **CMR Engineering
   <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://github.com/pranav1-rock">
+<a href="https://github.com/kundempranav1">
   <img src="https://skillicons.dev/icons?i=github" />
 </a>
 </p>
